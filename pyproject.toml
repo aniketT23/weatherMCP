@@ -1,0 +1,8 @@
+[project]
+name = "weather-alerts-mcp"
+version = "0.1.0"
+description = "FastMCP server to fetch weather alert types from weather.gov"
+requires-python = ">=3.9"
+
+[tool.fastmcp]
+entrypoint = "server:mcp"
